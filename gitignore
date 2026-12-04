@@ -1,0 +1,17 @@
+# Data files (Kaggle dataset must not be uploaded)
+*.csv
+*.parquet
+data/
+
+# Secrets and credentials
+.env
+*.pem
+*.key
+.aws/
+credentials
+
+# Python and OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
